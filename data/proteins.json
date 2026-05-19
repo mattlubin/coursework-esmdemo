@@ -1,0 +1,249 @@
+{
+  "proteins": [
+    {
+      "id": "P0ABB4",
+      "protein_name": "ATP synthase subunit beta",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Universal",
+      "sequence_length": 460,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0ABB4.json"
+    },
+    {
+      "id": "P0CE47",
+      "protein_name": "Elongation factor Tu",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Bacteria",
+      "sequence_length": 394,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0CE47.json"
+    },
+    {
+      "id": "P0A6M8",
+      "protein_name": "Elongation factor G",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Bacteria",
+      "sequence_length": 704,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0A6M8.json"
+    },
+    {
+      "id": "P0A6Y8",
+      "protein_name": "Chaperone protein DnaK",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Universal",
+      "sequence_length": 638,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0A6Y8.json"
+    },
+    {
+      "id": "P0A6F5",
+      "protein_name": "60 kDa chaperonin (GroEL)",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Universal",
+      "sequence_length": 548,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0A6F5.json"
+    },
+    {
+      "id": "P0A9B2",
+      "protein_name": "Glyceraldehyde-3-phosphate dehydrogenase A",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Universal",
+      "sequence_length": 331,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0A9B2.json"
+    },
+    {
+      "id": "P0A6P9",
+      "protein_name": "Enolase",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Universal",
+      "sequence_length": 432,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0A6P9.json"
+    },
+    {
+      "id": "P36683",
+      "protein_name": "Aconitate hydratase B",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Universal",
+      "sequence_length": 865,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P36683.json"
+    },
+    {
+      "id": "P0A7G6",
+      "protein_name": "Protein RecA",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Bacteria",
+      "sequence_length": 353,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0A7G6.json"
+    },
+    {
+      "id": "P0A9A6",
+      "protein_name": "Cell division protein FtsZ",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Bacteria",
+      "sequence_length": 383,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0A9A6.json"
+    },
+    {
+      "id": "P0A9X4",
+      "protein_name": "Rod shape-determining protein MreB",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Bacteria",
+      "sequence_length": 347,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0A9X4.json"
+    },
+    {
+      "id": "P03004",
+      "protein_name": "Chromosomal replication initiator protein DnaA",
+      "organism": "Escherichia coli (K-12)",
+      "domain": "Bacteria",
+      "sequence_length": 467,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P03004.json"
+    },
+    {
+      "id": "Q58256",
+      "protein_name": "Methyl-coenzyme M reductase subunit alpha",
+      "organism": "Methanothermobacter thermautotrophicus",
+      "domain": "Archaea",
+      "sequence_length": 553,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "Q58256.json"
+    },
+    {
+      "id": "Q57625",
+      "protein_name": "Fibrillarin-like rRNA/tRNA 2'-O-methyltransferase",
+      "organism": "Methanothermobacter thermautotrophicus",
+      "domain": "Archaea",
+      "sequence_length": 172,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "Q57625.json"
+    },
+    {
+      "id": "P68431",
+      "protein_name": "Histone H3.1",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 136,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P68431.json"
+    },
+    {
+      "id": "P62805",
+      "protein_name": "Histone H4",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 103,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P62805.json"
+    },
+    {
+      "id": "Q71U36",
+      "protein_name": "Tubulin alpha-1A chain",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 451,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "Q71U36.json"
+    },
+    {
+      "id": "P07437",
+      "protein_name": "Tubulin beta chain",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 444,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P07437.json"
+    },
+    {
+      "id": "P60709",
+      "protein_name": "Actin, cytoplasmic 1",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 375,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P60709.json"
+    },
+    {
+      "id": "P0CG48",
+      "protein_name": "Polyubiquitin-C",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 685,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0CG48.json"
+    },
+    {
+      "id": "P0DP23",
+      "protein_name": "Calmodulin-1",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 149,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P0DP23.json"
+    },
+    {
+      "id": "P06493",
+      "protein_name": "Cyclin-dependent kinase 1",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 297,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P06493.json"
+    },
+    {
+      "id": "P99999",
+      "protein_name": "Cytochrome c",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 105,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P99999.json"
+    },
+    {
+      "id": "O03042",
+      "protein_name": "Ribulose bisphosphate carboxylase large chain",
+      "organism": "Spinacia oleracea",
+      "domain": "Eukarya",
+      "sequence_length": 479,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "O03042.json"
+    },
+    {
+      "id": "P83755",
+      "protein_name": "Photosystem II protein D1",
+      "organism": "Spinacia oleracea",
+      "domain": "Eukarya",
+      "sequence_length": 353,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P83755.json"
+    },
+    {
+      "id": "P69905",
+      "protein_name": "Hemoglobin subunit alpha",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 142,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P69905.json"
+    },
+    {
+      "id": "P68871",
+      "protein_name": "Hemoglobin subunit beta",
+      "organism": "Homo sapiens",
+      "domain": "Eukarya",
+      "sequence_length": 147,
+      "esm2_model": "facebook/esm2_t33_650M_UR50D",
+      "data_file": "P68871.json"
+    }
+  ],
+  "generated_at": "2026-05-14T21:02:22.957775+00:00",
+  "total_proteins": 27
+}
